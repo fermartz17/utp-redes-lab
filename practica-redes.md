@@ -31,14 +31,4 @@ show ip interface brief
 show running-config
 ```
 
-## Resultados
-| Prueba | Resultado esperado | Resultado observado |
-|---|---|---|
-| PC-1 a PC-2 | Respuestas ICMP | [Completar] |
-| PC-1 a router | Respuestas ICMP | [Completar] |
 
-## Diagnóstico básico
-Si no hay conectividad, comprueba cableado, estado de interfaces, IP/máscara, gateway y posibles errores de configuración.
-
-## Conclusión
-[Escribe qué aprendiste, qué dificultades surgieron y cómo las resolviste.]
